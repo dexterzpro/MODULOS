@@ -11,7 +11,7 @@ window.STUDY_CONFIG = {
 
   /* ▼▼▼ 1) PEGA AQUÍ TU API KEY DE GEMINI ▼▼▼
      (la sacas gratis en https://aistudio.google.com/apikey)            */
-  geminiKey: "AQ.Ab8RN6IXjcP7KHAmq0eausfzuClYq3wxz_jQT4ZNTegSnaQawg",
+  geminiKey: "AQ.Ab8RN6KwGoXop9u0I9KsZ_FocyvQo0-9w4I2dnh2c7cfXXaEbg",
 
 
   /* ▼▼▼ 2) DATOS DE LA BASE COMPARTIDA (Supabase) ▼▼▼
